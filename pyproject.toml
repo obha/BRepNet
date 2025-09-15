@@ -20,7 +20,9 @@ classifiers = [
 ]
 
 # Note: heavy runtime deps (torch, occwl, pythonocc) are expected to be provided by the conda env.
-dependencies = []
+dependencies = [
+  "requests>=2.31.0"
+]
 
 [tool.setuptools]
 include-package-data = true
