@@ -24,9 +24,9 @@ from pytorch_lightning import Trainer
 from pathlib import Path
 import shutil
 
-from models.brepnet import BRepNet
-import utils.data_utils as data_utils
-from pipeline.extract_brepnet_data_from_step import extract_brepnet_data_from_step
+from core.models.brepnet import BRepNet
+import core.utils.data_utils as data_utils
+from tasks.pipeline.extract_brepnet_data_from_step import extract_brepnet_data_from_step
 
 def copy_standardization(original_dataset):
     dataset = {}

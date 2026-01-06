@@ -21,7 +21,8 @@ classifiers = [
 
 # Note: heavy runtime deps (torch, occwl, pythonocc) are expected to be provided by the conda env.
 dependencies = [
-  "requests>=2.31.0"
+  "flytekit>=1.16.11",
+  "requests>=2.31.0",
 ]
 
 [tool.setuptools]

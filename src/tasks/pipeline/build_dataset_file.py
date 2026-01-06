@@ -17,8 +17,8 @@ from sklearn.model_selection import train_test_split
 import sys
 import tqdm
 
-import utils.data_utils as data_utils
-from pipeline.running_stats import RunningStats
+import core.utils.data_utils as data_utils
+from running_stats import RunningStats
 
 def stats_to_json(stats):
     data = []

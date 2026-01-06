@@ -6,9 +6,9 @@ from pathlib import Path
 
 import torch
 
-from dataloaders.brepnet_dataset import BRepNetDataset, brepnet_collate_fn
-from pipeline.extract_brepnet_data_from_step import BRepNetExtractor
-import utils.data_utils as data_utils
+from core.dataloaders.brepnet_dataset import BRepNetDataset, brepnet_collate_fn
+from tasks.pipeline.extract_brepnet_data_from_step import BRepNetExtractor
+import core.utils.data_utils as data_utils
 
 from tests.test_base import TestBase
 import unittest

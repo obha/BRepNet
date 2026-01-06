@@ -2,7 +2,7 @@ import argparse
 from pytorch_lightning import Trainer
 from pathlib import Path
 
-from models.brepnet import BRepNet
+from core.models.brepnet import BRepNet
 
 def do_testing(opts):
 

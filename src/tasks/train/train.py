@@ -5,8 +5,8 @@ from pytorch_lightning import loggers as pl_loggers
 from pathlib import Path
 import time
 
-from models.brepnet import BRepNet
-import utils.data_utils as data_utils 
+from core.models.brepnet import BRepNet
+import core.utils.data_utils as data_utils 
 
 def save_results(log_dir, opts, results):
     output_file = log_dir / "test_results.json"

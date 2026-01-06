@@ -23,9 +23,10 @@ from OCC.Core.GeomAbs import (GeomAbs_Plane, GeomAbs_Cylinder, GeomAbs_Cone,
                               GeomAbs_OffsetCurve, GeomAbs_OtherCurve)
                               
 
-from pipeline.entity_mapper import EntityMapper
-from pipeline.extract_brepnet_data_from_step import BRepNetExtractor
-import utils.data_utils as data_utils
+import core.utils.data_utils as data_utils
+
+from tasks.pipeline.entity_mapper import EntityMapper
+from tasks.pipeline.extract_brepnet_data_from_step import BRepNetExtractor
 
 class TestBRepNetExtractor(unittest.TestCase):
 

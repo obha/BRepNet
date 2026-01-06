@@ -6,10 +6,11 @@ import shutil
 
 import torch
 
-from dataloaders.brepnet_dataset import BRepNetDataset, brepnet_collate_fn
-from dataloaders.brepnet_dataset_old import BRepNetDatasetOld
-from pipeline.extract_brepnet_data_from_json import BRepNetJsonExtractor
-import utils.data_utils as data_utils
+from core.dataloaders.brepnet_dataset import BRepNetDataset, brepnet_collate_fn
+from core.dataloaders.brepnet_dataset_old import BRepNetDatasetOld
+import core.utils.data_utils as data_utils
+
+from tasks.pipeline.extract_brepnet_data_from_json import BRepNetJsonExtractor
 
 from tests.test_base import TestBase
 import unittest

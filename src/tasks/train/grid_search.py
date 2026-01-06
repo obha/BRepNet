@@ -6,9 +6,11 @@ import copy
 from pytorch_lightning import Trainer
 import xlsxwriter
 
+from core.models.brepnet import BRepNet
+
 from pipeline.running_stats import RunningStats
-from models.brepnet import BRepNet
-from train.train import do_training
+
+from train import do_training
 
 def write_col_headings(worksheet, option1, option2, output):
     """

@@ -5,7 +5,7 @@ import numpy as np
 from pathlib import Path
 from tqdm import tqdm
 
-import utils.data_utils as data_utils
+import core.utils.data_utils as data_utils
 
 class BRepNetJsonExtractor:
     def __init__(self, topology, features, feature_schema):

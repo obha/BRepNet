@@ -6,7 +6,7 @@ Open Cascade
 import numpy as np
 from occwl.io import load_step
 
-import utils.data_utils as data_utils
+import core.utils.data_utils as data_utils
 
 
 class SegmentationFileCrosschecker:

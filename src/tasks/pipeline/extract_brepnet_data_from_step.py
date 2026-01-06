@@ -41,8 +41,8 @@ from pipeline.entity_mapper import EntityMapper
 from pipeline.face_index_validator import FaceIndexValidator
 from pipeline.segmentation_file_crosschecker import SegmentationFileCrosschecker
 
-import utils.scale_utils as scale_utils 
-from utils.create_occwl_from_occ import create_occwl
+import core.utils.scale_utils as scale_utils 
+from core.utils.create_occwl_from_occ import create_occwl
 
 class BRepNetExtractor:
     def __init__(self, step_file, output_dir, feature_schema, scale_body=True):

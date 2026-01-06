@@ -4,7 +4,7 @@ import shutil
 import tempfile
 import unittest
 
-import utils.data_utils as data_utils
+import core.utils.data_utils as data_utils
 
 class TestBase(unittest.TestCase):
 
